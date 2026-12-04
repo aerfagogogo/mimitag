@@ -1,0 +1,82 @@
+<div id="pocket-concept" class="viz-dotted-background">
+<style>
+#pocket-concept{padding:24px 10px;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color-scheme:light dark}
+#pocket-concept .phone{--paper:light-dark(#fbfbfa,#1a1a19);--ink:light-dark(#282724,#eeeae4);--sub:light-dark(#716c65,#b6afa7);--line:light-dark(#e5e0da,#393733);--accent:light-dark(#b64832,#ed947e);--soft:light-dark(#f1eeea,#262522);background:var(--paper);color:var(--ink);max-width:390px;margin:auto;border:1px solid var(--line);border-radius:30px;overflow:hidden;box-shadow:0 12px 40px #00000012}
+#pocket-concept *{box-sizing:border-box}
+#pocket-concept button{font:inherit;color:inherit;cursor:inherit;min-height:44px;border:0;background:transparent;padding:10px 12px;border-radius:12px}
+#pocket-concept button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#pocket-concept .top{padding:24px 22px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+#pocket-concept .brand{font-family:Georgia,"Songti SC",serif;font-size:26px;font-weight:600}
+#pocket-concept .small{font-size:12px;color:var(--sub)}
+#pocket-concept .device{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--sub)}
+#pocket-concept .tabs{display:flex;margin:0 20px;border-bottom:1px solid var(--line);gap:6px}
+#pocket-concept .tabs button{flex:1;border-radius:0;color:var(--sub)}
+#pocket-concept .tabs button[aria-selected=true]{color:var(--accent);box-shadow:inset 0 -2px var(--accent);font-weight:600}
+#pocket-concept .panel{padding:22px;min-height:355px}
+#pocket-concept .panel[hidden]{display:none}
+#pocket-concept .eyebrow{font-size:12px;color:var(--sub);margin-bottom:12px}
+#pocket-concept .request{background:var(--soft);padding:15px 17px;border-radius:17px 17px 3px 17px;margin:0 0 22px 25px;font-size:15px;line-height:1.6}
+#pocket-concept .response{line-height:1.75;font-size:15px;margin:0 0 18px}
+#pocket-concept .result{border:1px solid var(--line);padding:16px;border-radius:16px}
+#pocket-concept .row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#pocket-concept .primary{background:var(--accent);color:light-dark(#fff,#241c18);font-weight:600}
+#pocket-concept .secondary{background:var(--soft)}
+#pocket-concept .actions{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+#pocket-concept .composer{margin:0 16px 16px;padding:10px;background:var(--soft);border-radius:20px;display:flex;align-items:center;gap:4px}
+#pocket-concept input{min-width:0;flex:1;border:0;background:transparent;color:var(--ink);font:inherit;font-size:16px;outline-offset:4px;padding:8px 2px;width:100%}
+#pocket-concept .composer button{flex-shrink:0}
+#pocket-concept svg{width:18px;height:18px}
+#pocket-concept .bottom{border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:8px 10px 14px}
+#pocket-concept .bottom button{display:flex;align-items:center;gap:7px;font-size:13px}
+#pocket-concept .bottom .selected{color:var(--accent)}
+#pocket-concept h3{font-size:22px;margin:8px 0 14px}
+#pocket-concept .app-preview{border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:12px}
+#pocket-concept .app-preview .primary{width:100%;margin-top:15px}
+#pocket-concept .change{padding:14px 0;border-bottom:1px solid var(--line);line-height:1.6}
+#pocket-concept .change strong{font-size:15px}
+#pocket-concept .note{font-size:12px;color:var(--sub);line-height:1.5;margin:12px 0 0}
+#pocket-concept .feedback{font-size:13px;color:var(--accent);padding:0 22px 12px;min-height:22px}
+</style>
+<div class="phone" aria-label="随身 Codex 概念界面">
+  <div class="top"><div><div class="small">刷题宝 / 首页优化</div><div class="brand">继续创造</div></div><div class="device"><i data-lucide="monitor" aria-hidden="true"></i>Mac mini</div></div>
+  <div class="tabs" role="tablist" aria-label="任务空间">
+    <button class="cursor-interaction" id="pc-talk-tab" role="tab" aria-selected="true" aria-controls="pc-talk" data-tab="talk">对话</button>
+    <button class="cursor-interaction" id="pc-preview-tab" role="tab" aria-selected="false" aria-controls="pc-preview" data-tab="preview">预览</button>
+    <button class="cursor-interaction" id="pc-changes-tab" role="tab" aria-selected="false" aria-controls="pc-changes" data-tab="changes">改动 <span class="small">2</span></button>
+  </div>
+  <section class="panel" id="pc-talk" role="tabpanel" aria-labelledby="pc-talk-tab">
+    <div class="eyebrow">今天 14:32 · 示例任务</div>
+    <p class="request">首页再简单一点。让我一打开就能继续上次的刷题。</p>
+    <p class="response">把「继续刷题」放到了最显眼的位置，也收起了重复的说明。</p>
+    <div class="result"><div class="row"><strong>首页已可预览</strong><i data-lucide="layout-template" aria-hidden="true"></i></div><div class="note">2 处界面调整 · 概念演示</div><div class="actions"><button class="primary cursor-interaction" data-open="preview">打开预览</button><button class="secondary cursor-interaction" data-open="changes">查看改动</button></div></div>
+  </section>
+  <section class="panel" id="pc-preview" role="tabpanel" aria-labelledby="pc-preview-tab" hidden>
+    <div class="row eyebrow"><span>首页 · 可点选修改</span><i data-lucide="mouse-pointer-2" aria-hidden="true"></i></div>
+    <div class="app-preview"><div class="small">刷题宝</div><h3>接着上次，继续。</h3><div class="small">配电自动化 · 第 24 / 100 题</div><button class="primary cursor-interaction" id="pc-select">继续刷题</button><div class="note">我的题库　　学习记录</div></div>
+    <div class="result" id="pc-selection" hidden><strong>已选中「继续刷题」</strong><div class="note">修改意见会带上这个控件的位置。</div><div class="actions"><button class="secondary cursor-interaction" id="pc-enlarge">按钮再大一点</button></div></div>
+    <p class="note">演示：点按钮选中，再修改它。</p>
+  </section>
+  <section class="panel" id="pc-changes" role="tabpanel" aria-labelledby="pc-changes-tab" hidden>
+    <div class="eyebrow">本次调整</div><h3>一眼看懂改了什么</h3>
+    <div class="change"><strong>突出继续刷题</strong><div class="small">次要入口 → 首页主按钮</div></div>
+    <div class="change"><strong>收起重复说明</strong><div class="small">首页长段文字 → 设置中的说明</div></div>
+    <div class="actions"><button class="primary cursor-interaction" id="pc-accept">确认这个方向</button><button class="secondary cursor-interaction" id="pc-undo">撤回本轮</button></div><p class="note">这里只演示交互，不修改真实项目。</p>
+  </section>
+  <div class="feedback" aria-live="polite" id="pc-feedback"></div>
+  <form class="composer" id="pc-form"><input aria-label="修改意见" placeholder="说说下一步想怎么改…" id="pc-input"><button type="button" class="cursor-interaction" id="pc-mic" aria-label="语音输入示意"><i data-lucide="mic" aria-hidden="true"></i></button><button class="primary cursor-interaction" aria-label="发送演示意见"><i data-lucide="arrow-up" aria-hidden="true"></i></button></form>
+  <nav class="bottom" aria-label="主导航"><button class="selected cursor-interaction" id="pc-work"><i data-lucide="panels-top-left" aria-hidden="true"></i>工作台</button><button class="cursor-interaction" id="pc-new"><i data-lucide="plus" aria-hidden="true"></i>新想法</button><button class="cursor-interaction" id="pc-projects"><i data-lucide="folder" aria-hidden="true"></i>项目</button></nav>
+</div>
+<script>
+(()=>{const root=document.getElementById('pocket-concept');const q=s=>root.querySelector(s);const feedback=q('#pc-feedback');
+function openTab(name){root.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===name)));root.querySelectorAll('.panel').forEach(p=>p.hidden=p.id!=='pc-'+name);feedback.textContent='';}
+root.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>openTab(b.dataset.tab));root.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>openTab(b.dataset.open));
+q('#pc-select').onclick=()=>{q('#pc-selection').hidden=false;};
+q('#pc-enlarge').onclick=()=>{q('#pc-select').style.minHeight='64px';feedback.textContent='演示：按钮已加高。可以接着提出修改。';};
+q('#pc-accept').onclick=()=>{feedback.textContent='演示：已确认方向，发布会在独立步骤中进行。';};
+q('#pc-undo').onclick=()=>{q('#pc-select').style.minHeight='44px';q('#pc-selection').hidden=true;feedback.textContent='演示：已撤回按钮尺寸调整。';};
+q('#pc-mic').onclick=()=>{feedback.textContent='语音入口示意：实际应用可录音、转文字后发送。';};
+q('#pc-form').onsubmit=e=>{e.preventDefault();const value=q('#pc-input').value.trim();feedback.textContent=value?'演示意见已记录：'+value:'先写下想修改的地方。';};
+q('#pc-work').onclick=()=>openTab('talk');q('#pc-new').onclick=()=>{q('#pc-input').value='';q('#pc-input').focus();feedback.textContent='新想法示意：输入后可选择项目再开始。';};q('#pc-projects').onclick=()=>{feedback.textContent='当前示例项目：刷题宝 · 首页优化';};
+})();
+</script>
+</div>
